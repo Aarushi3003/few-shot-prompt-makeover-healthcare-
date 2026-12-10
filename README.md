@@ -3,7 +3,7 @@
 # 🏥 Few-shot Prompt Makeover for Hospital Tasks
 
 **🎓 Course:** Prompt Engineering, AI & ML | MBA Healthcare, Chitkara Business School | Day 2  
-**✍️ Author:** [Your Name]  
+**✍️ Author:** [Aarushi]  
 
 ---
 
